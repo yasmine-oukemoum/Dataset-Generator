@@ -1,0 +1,25 @@
+Here is the dataset in a table format:
+
+| Title | Category | Level | Description | Platform |
+| --- | --- | --- | --- | --- |
+| Google AI | Artificial Intelligence (AI) | N/A | N/A | Google |
+| Introduction to Artificial Intelligence (AI) | Artificial Intelligence (AI) | Essentials | Learn the basics of AI | N/A |
+| AI For Everyone | Artificial Intelligence (AI) | N/A | Explore AI and its applications | N/A |
+| Introduction to AI | Artificial Intelligence (AI) | Fundamentals | Get started with AI | N/A |
+| Google AI Essentials | Artificial Intelligence (AI) | Essentials | Learn the essentials of Google AI | Google |
+| IBM RAG and Agentic AI | Artificial Intelligence (AI) | Advanced | Understand agent-based AI and its applications | IBM |
+| Microsoft AI & ML Engineering | Artificial Intelligence (AI) | Advanced | Learn about AI and machine learning engineering on Microsoft | Microsoft |
+| Agentic AI and AI Agents for Leaders | Artificial Intelligence (AI) | Advanced | Explore AI agents and leadership | N/A |
+| Machine Learning | Machine Learning | Fundamentals | Learn the basics of machine learning | N/A |
+| AI For Business | Artificial Intelligence (AI) | Business | Understand how AI can be applied in business | N/A |
+| Fundamentals of Machine Learning and Artificial Intelligence | Artificial Intelligence (AI) | Fundamentals | Learn the fundamentals of ML and AI | N/A |
+| AI Agent Developer | Artificial Intelligence (AI) | Advanced | Develop AI agents | N/A |
+
+Note:
+
+* The "Level" column is either "Essentials", "Fundamentals", or "Advanced" based on the level of learning or expertise required.
+* The "Description" column provides a brief summary of what each course or program covers.
+* The "Platform" column indicates which platform or company offers each course or program. If no platform is specified, it means that the data does not provide information about the platform.
+
+Please let me know if you'd like me to make any changes!
+
