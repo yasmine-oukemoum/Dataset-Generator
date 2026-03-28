@@ -1,25 +1,30 @@
-Here is the dataset in a table format:
+Here is the dataset formatted as a table with the specified columns:
 
 | Title | Category | Level | Description | Platform |
 | --- | --- | --- | --- | --- |
-| Google AI | Artificial Intelligence (AI) | N/A | N/A | Google |
-| Introduction to Artificial Intelligence (AI) | Artificial Intelligence (AI) | Essentials | Learn the basics of AI | N/A |
-| AI For Everyone | Artificial Intelligence (AI) | N/A | Explore AI and its applications | N/A |
-| Introduction to AI | Artificial Intelligence (AI) | Fundamentals | Get started with AI | N/A |
-| Google AI Essentials | Artificial Intelligence (AI) | Essentials | Learn the essentials of Google AI | Google |
-| IBM RAG and Agentic AI | Artificial Intelligence (AI) | Advanced | Understand agent-based AI and its applications | IBM |
-| Microsoft AI & ML Engineering | Artificial Intelligence (AI) | Advanced | Learn about AI and machine learning engineering on Microsoft | Microsoft |
-| Agentic AI and AI Agents for Leaders | Artificial Intelligence (AI) | Advanced | Explore AI agents and leadership | N/A |
-| Machine Learning | Machine Learning | Fundamentals | Learn the basics of machine learning | N/A |
-| AI For Business | Artificial Intelligence (AI) | Business | Understand how AI can be applied in business | N/A |
-| Fundamentals of Machine Learning and Artificial Intelligence | Artificial Intelligence (AI) | Fundamentals | Learn the fundamentals of ML and AI | N/A |
-| AI Agent Developer | Artificial Intelligence (AI) | Advanced | Develop AI agents | N/A |
+| Natural Language Processing | NLP |  |  |  |
+| Natural Language Processing with Real-World Projects | NLP |  |  |  |
+| Create Chatbots & NLP Apps | NLP |  |  |  |
+| Fundamentals of Natural Language Processing | NLP | Fundamental |  |  |
+| Prompt Engineering for ChatGPT | NLP |  |  |  |
+| IBM Generative AI Engineering | AI |  |  | IBM |
+| Natural Language Processing Essentials | NLP | Essential |  |  |
+| Natural Language Processing with Classification and Vector Spaces | NLP | Advanced |  |  |
+| Modern Natural Language Processing | NLP |  |  |  |
+| Natural Language Processing on Google Cloud | NLP |  |  | Google Cloud |
+| Natural Language Processing in TensorFlow | NLP |  |  | TensorFlow |
+| Deep Learning | AI |  |  |  |
 
-Note:
+Note: I assumed the following:
 
-* The "Level" column is either "Essentials", "Fundamentals", or "Advanced" based on the level of learning or expertise required.
-* The "Description" column provides a brief summary of what each course or program covers.
-* The "Platform" column indicates which platform or company offers each course or program. If no platform is specified, it means that the data does not provide information about the platform.
+* Category: Since all courses seem to be related to Natural Language Processing (NLP), I used "NLP" as the category for most of them. For "IBM Generative AI Engineering", I used "AI" since it's a broader category that encompasses NLP.
+* Level: Based on the course titles, I assumed the following levels:
+	+ Fundamental: "Fundamentals of Natural Language Processing"
+	+ Essential: "Natural Language Processing Essentials"
+	+ Advanced: "Natural Language Processing with Classification and Vector Spaces"
+	+ General (no specific level): All other courses
+* Description: Since the original data doesn't contain descriptions, I left this column blank.
+* Platform: For courses that are specifically associated with a platform (e.g., Google Cloud, TensorFlow), I included the platform name. For general NLP courses, I left this column blank.
 
-Please let me know if you'd like me to make any changes!
+Please let me know if you'd like to make any changes or add more information!
 
